@@ -1,6 +1,5 @@
 
 <html>
-<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,19 +8,27 @@
 </head>
 <body>
 
+
 <header>
   <nav class="navbar">
     <a href="index.html" class="logo">MyPortfolio ♡</a>
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Me</a>
-      <a href="education.html">Education</a>
-      <a href="experience.html">Experience</a>
-      <a href="family.html">Family</a>
-      <a href="gallery.html" class="active">Gallery</a>
-    </div>
+
+    <details class="menu">
+      <summary aria-label="Navigation menu">☰</summary>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="family.html">Family</a>
+        <a href="gallery.html" class="active">Gallery</a>
+      </div>
+    </details>
+
   </nav>
 </header>
+
 
 <main>
   <section class="page-banner">
@@ -29,61 +36,251 @@
     <p>A collection of memories and achievements.</p>
   </section>
 
+  
   <section class="section">
-    <h2 class="section-title">Favourite <span>Memories</span></h2>
+  <div class="gallery-memories-glass">
+
+    <h2 class="section-title">
+      Favourite <span>Memories</span>
+    </h2>
+
     <p class="subtitle">Little moments worth remembering.</p>
 
-    <div class="gallery-grid">
-      <div class="gallery-item">
-        <img src="images/gallery1.jpg" alt="University memory">
-        <h3>University Life</h3>
-      </div>
+    <div class="gallery-album-grid">
 
-      <div class="gallery-item">
+      <!-- INTERNSHIP JOURNEY -->
+
+      <button class="gallery-album-card"
+        onclick="openAlbum('internship-album', this)">
+
         <img src="images/gallery2.jpg" alt="Internship memory">
         <h3>Internship Journey</h3>
+        <p>View Album</p>
+        <span class="album-arrow"></span>
+      </button>
+
+      <div class="gallery-album-panel"
+        id="internship-album" hidden>
+
+        <h2>Internship Journey ♡</h2>
+
+        <div class="album-photo-grid">
+          <img src="images/internship1.jpg" alt="Internship">
+          <img src="images/internship2.jpg" alt="Internship">
+          <img src="images/internship3.jpg" alt="Internship">
+          <img src="images/internship4.jpg" alt="Internship">
+        </div>
+
+        <p>A journey filled with learning and new experiences.</p>
+
       </div>
 
-      <div class="gallery-item">
+
+      <!-- MEMORIES WITH FRIENDS -->
+
+      <button class="gallery-album-card"
+        onclick="openAlbum('friends-album', this)">
+
         <img src="images/gallery3.jpg" alt="Friends memory">
         <h3>Memories with Friends</h3>
+        <p>View Album</p>
+        <span class="album-arrow"></span>
+      </button>
+
+      <div class="gallery-album-panel"
+        id="friends-album" hidden>
+
+        <h2>Memories with Friends ♡</h2>
+
+        <div class="album-photo-grid">
+          <img src="images/friends1.jpg" alt="Friends">
+          <img src="images/friends2.jpg" alt="Friends">
+          <img src="images/friends3.jpg" alt="Friends">
+          <img src="images/friends4.jpg" alt="Friends">
+        </div>
+
+        <p>Little moments with my favourite people.</p>
+
       </div>
 
-      <div class="gallery-item">
-        <img src="images/gallery4.jpg" alt="Programme activity">
-        <h3>Programme Activities</h3>
-      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section soft-bg">
+ <section class="section soft-bg">
+
+    <div class="gallery-memories-glass">
+
     <h2 class="section-title">My <span>Achievements</span></h2>
+    <div class="achievement-grid">
 
-    <div class="card-grid">
-      <div class="card">
-        <div class="emoji">🏆</div>
-        <h3>Achievements</h3>
-        <p>Add your academic or personal achievements here.</p>
-      </div>
+        <!-- ACHIEVEMENT -->
+        <button class="card achievement-card"
+            onclick="openAchievement('achievement-photo', this)">
+            <div class="emoji">🏆</div>
+            <h3>Achievement</h3>
+            <p>A collection of my proudest achievement.</p>
+            <span class="achievement-arrow"></span>
+        </button>
 
-      <div class="card">
-        <div class="emoji">📜</div>
-        <h3>Certificates</h3>
-        <p>Showcase certificates from programmes or activities.</p>
-      </div>
+        <!-- CERTIFICATE -->
+        <button class="card achievement-card"
+            onclick="openAchievement('certificate-photo', this)">
+            <div class="emoji">📜</div>
+            <h3>Certificate</h3>
+            <p>Recognition of my efforts.</p>
+            <span class="achievement-arrow"></span>
+        </button>
 
-      <div class="card">
-        <div class="emoji">🎨</div>
-        <h3>My Projects</h3>
-        <p>Share your creative and academic projects.</p>
-      </div>
+        <!-- MY PROJECT -->
+        <button class="card achievement-card"
+            onclick="openAchievement('project-photo', this)">
+            <div class="emoji">🎨</div>
+            <h3>My Projects</h3>
+            <p>A showcase of my creativity and skill.</p>
+            <span class="achievement-arrow"></span>
+        </button>
+
     </div>
-  </section>
+
+    <!-- ACHIEVEMENT PHOTO -->
+    <div class="achievement-panel" id="achievement-photo" hidden>
+        <h2>My Achievements ♡</h2>
+        <img src="images/achievement.jpg" alt="My achievement">
+        <p>My biggest achievement was when I got the chance to intern at the SPR and obtain the officer pass card during the PRU DUN Negeri Sembilan. This is the most unforgettable memory and experience I've ever had.🥹</p>
+    </div>
+
+    <!-- CERTIFICATE PHOTO -->
+    <div class="achievement-panel" id="certificate-photo" hidden>
+        <h2>My Certificates ♡</h2>
+        <img src="images/certificate.jpg" alt="My certificate">
+        <p>This is not merely a certificate, but also a reflection of my hardwork and dedication throughout the whole semester.</p>
+    </div>
+
+    <!-- PROJECT PHOTO -->
+    <div class="achievement-panel" id="project-photo" hidden>
+        <h2>My Projects ♡</h2>
+        <img src="images/project.jpg" alt="My project">
+        <p>This is where I put all my effort in ensuring complex information turns into something simpler with a creative design. Throughout this project, it enhance my confidence and creativity when I keep asking for other people opinion and exchanging thoughts.</p>
+    </div>
+
+    </div>
+</section>
+<!-- CONTACT EMAIL SECTION -->
+
+<section class="section" id="contact-me">
+
+    <div class="gallery-memories-glass contact-glass">
+
+        <h2 class="section-title">
+            Get in <span>Touch ♡</span>
+        </h2>
+
+        <p class="contact-subtitle">
+            Have something to share? I'd love to hear from you!
+        </p>
+
+        <div class="contact-layout">
+
+            <!-- LEFT SIDE -->
+
+            <div class="contact-info">
+
+                <div class="contact-icon">
+                    <i data-lucide="mail"></i>
+                </div>
+
+                <h2>Let's Talk!</h2>
+
+                <p>
+                    Whether it's a question, feedback or just
+                    a friendly hello, feel free to drop me
+                    a message.
+                </p>
+
+                <div class="contact-email-info">
+
+                    <i data-lucide="mail"></i>
+
+                    <div>
+                        <h3>Email Me</h3>
+                        <p>Open for connections</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE - EMAIL FORM -->
+
+            <form id="contact-form"
+                  action="https://formspree.io/f/xwlogaqz"
+                  method="POST">
+
+                <label for="contact-name">Your Name *</label>
+
+                <input type="text"
+                       id="contact-name"
+                       name="name"
+                       placeholder="Enter your name"
+                       required>
+
+                <label for="contact-email">Email Address *</label>
+
+                <input type="email"
+                       id="contact-email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <label for="contact-subject">Subject *</label>
+
+                <input type="text"
+                       id="contact-subject"
+                       name="subject"
+                       placeholder="Enter subject"
+                       required>
+
+                <label for="contact-message">Your Message *</label>
+
+                <textarea id="contact-message"
+                          name="message"
+                          rows="5"
+                          placeholder="Write your message here..."
+                          required></textarea>
+
+                <button type="submit" class="contact-submit">
+                    <i data-lucide="send"></i>
+                    Send Message
+                </button>
+
+                <p id="contact-status" role="status"></p>
+
+                <small class="contact-privacy">
+                    Your submission is processed with love
+                    to deliver your message.
+                </small>
+
+            </form>
+
+        </div>
+
+        <p class="contact-caption">
+            Thank you for stopping by my personal portfolio 💞
+        </p>
+
+    </div>
+
+</section>
 </main>
 
+
 <footer>
-  <p>© 2026 My Personal Portfolio | Made with ♡</p>
+  <p>© 2026 My Personal Portfolio | By Iffa Fasiha Mokhtar ♡</p>
 </footer>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="script.js"></script>
 
 </body>
 </html>

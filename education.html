@@ -1,6 +1,5 @@
 
-<!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,15 +11,21 @@
 <header>
   <nav class="navbar">
     <a href="index.html" class="logo">MyPortfolio ♡</a>
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Me</a>
-      <a href="education.html" class="active">Education</a>
-      <a href="experience.html">Experience</a>
-      <a href="family.html">Family</a>
-      <a href="gallery.html">Gallery</a>
-    </div>
-  </nav>
+
+    <details class="menu">
+      <summary aria-label="Navigation menu">☰</summary>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="education.html" class="active">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="family.html">Family</a>
+        <a href="gallery.html">Gallery</a>
+      </div>
+    </details>
+
+  </nav> 
 </header>
 
 <main>
@@ -29,41 +34,381 @@
     <p>Every step is part of my learning journey.</p>
   </section>
 
-  <section class="section">
-    <h2 class="section-title">Academic <span>Journey</span></h2>
+<!-- INTERACTIVE ACADEMIC TIMELINE -->
 
-    <div class="timeline">
-      <div class="timeline-item">
-        <span class="tag">University</span>
-        <h3>Universiti Teknologi MARA (UiTM)</h3>
-        <h4>Diploma in Information Management</h4>
-        <p>
-          Currently pursuing my diploma studies,
-          gaining knowledge and practical skills.
-        </p>
-      </div>
+<section class="section edu-journey-section">
 
-      <div class="timeline-item">
-        <span class="tag">Secondary School</span>
-        <h3>Your Secondary School</h3>
-        <h4>Sijil Pelajaran Malaysia (SPM)</h4>
-        <p>
-          Completed my secondary education
-          and participated in school activities.
-        </p>
-      </div>
+    <div class="edu-journey-glass">
 
-      <div class="timeline-item">
-        <span class="tag">Primary School</span>
-        <h3>Your Primary School</h3>
-        <p>
-          The beginning of my educational journey.
+        <h2>My Academic Journey</h2>
+
+        <p class="edu-journey-subtitle">
+            Every chapter tells a different story. ♡
         </p>
-      </div>
+
+        <ol class="edu-journey-list">
+
+            <li>
+                <a href="#kindergarten" class="active">
+                    <span class="edu-journey-icon">🧸</span>
+                    <h3>Kindergarten</h3>
+                    <p>2011 – 2012</p>
+                </a>
+            </li>
+
+            <li>
+                <a href="#primary-school">
+                    <span class="edu-journey-icon">📚</span>
+                    <h3>Primary School</h3>
+                    <p>2013 – 2018</p>
+                </a>
+            </li>
+
+            <li>
+                <a href="#secondary-school">
+                    <span class="edu-journey-icon">🏫</span>
+                    <h3>Secondary School</h3>
+                    <p>2019 – 2023</p>
+                </a>
+            </li>
+
+            <li>
+                <a href="#university">
+                    <span class="edu-journey-icon">🎓</span>
+                    <h3>Diploma</h3>
+                    <p>2024 – Present</p>
+                </a>
+            </li>
+
+        </ol>
+
+        <p class="edu-journey-caption">
+            Select a chapter to discover my story.
+        </p>
+
     </div>
-  </section>
 
-  <section class="section soft-bg">
+
+    <!-- EDUCATION CHAPTERS -->
+
+    <div class="edu-chapter-glass">
+
+        <!-- CHAPTER 01 - KINDERGARTEN -->
+
+        <article class="edu-chapter" id="kindergarten">
+
+            <div class="edu-chapter-header">
+                <span>CHAPTER 01 / 04</span>
+                <span>2011 – 2012</span>
+            </div>
+
+            <div class="edu-chapter-profile">
+
+                <img src="images/tadika.jpg"
+                     alt="Tadika Maria"
+                     class="edu-chapter-image">
+
+                <div class="edu-chapter-details">
+
+                    <h2>Tadika Maria</h2>
+
+                    <div class="edu-detail-item">
+                        <i data-lucide="map-pin"></i>
+                        <div>
+                            <small>Location</small>
+                            <p>Kajang, Selangor</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-detail-item">
+                        <i data-lucide="calendar-days"></i>
+                        <div>
+                            <small>Study Period</small>
+                            <p>2011 – 2012</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-detail-item">
+                        <i data-lucide="graduation-cap"></i>
+                        <div>
+                            <small>Education Level</small>
+                            <p>Preschool Education</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="edu-chapter-experience">
+
+                <h3>My Experience</h3>
+
+                <p>
+                    This was the beginning of my educational journey,
+                    where I learned basic knowledge. This is also where
+                    I learned basic reading, writing, swimming and
+                    counting skills. In addition, I also participated
+                    in various fun and creative activities that helped
+                    me develop my social skills. Here is also where I
+                    have the opportunity to make friends from different
+                    ethnic backgrounds including Malay, Chinese and
+                    Indian friends which somehow taught me to respect
+                    and appreciate cultural differences from a young age.
+                    Those moments were so memorable that I could never
+                    forget until these days!!🍭
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- CHAPTER 02 - PRIMARY SCHOOL -->
+
+        <article class="edu-chapter" id="primary-school" hidden>
+
+            <div class="edu-chapter-header">
+                <span>CHAPTER 02 / 04</span>
+                <span>2013 – 2018</span>
+            </div>
+
+            <div class="edu-chapter-profile">
+
+                <img src="images/primary.jpg"
+                     alt="Primary School"
+                     class="edu-chapter-image">
+
+                <div class="edu-chapter-details">
+
+                    <h2>Sekolah Kebangsaan Bandar Baru Bangi</h2>
+
+                    <div class="edu-detail-item">
+                        <i data-lucide="map-pin"></i>
+                        <div>
+                            <small>Location</small>
+                            <p>Seksyen 2, Bandar Baru Bangi, Selangor</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-detail-item">
+                        <i data-lucide="calendar-days"></i>
+                        <div>
+                            <small>Study Period</small>
+                            <p>2013 – 2018</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-detail-item">
+                        <i data-lucide="graduation-cap"></i>
+                        <div>
+                            <small>Education Level</small>
+                            <p>Ujian Peperiksaan Sekolah Rendah (UPSR)</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="edu-chapter-experience">
+
+                <h3>My Experience</h3>
+
+                <p>
+                    During my primary school years, I developed
+                    my academic knowledge and made many memories.
+                    Throughout my six years of schooling here,
+                    I have explored various subjects, developed new
+                    skills and discovered my interests. Despite that,
+                    I also learned the importance of friendship,
+                    respects and responsibility through my daily
+                    interactions with teachers and classmates.
+                    I also got the chance to be a prefect for the
+                    first time here in year 5. This period was not
+                    only about gaining knowledge but also about
+                    building my character and creating a meaningful
+                    childhood memories.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- CHAPTER 03 - SECONDARY SCHOOL -->
+
+        <article class="edu-chapter" id="secondary-school" hidden>
+
+            <div class="edu-chapter-header">
+                <span>CHAPTER 03 / 04</span>
+                <span>2019 – 2023</span>
+            </div>
+
+            <div class="edu-chapter-profile">
+
+                <img src="images/secondary.jpg"
+                     alt="Secondary School"
+                     class="edu-chapter-image">
+
+                <div class="edu-chapter-details">
+
+                    <h2>Sekolah Menengah Kebangsaan Bandar Baru Bangi</h2>
+
+                    <div class="edu-detail-item">
+                        <i data-lucide="map-pin"></i>
+                        <div>
+                            <small>Location</small>
+                            <p>Seksyen 2, Bandar Baru Bangi, Selangor</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-detail-item">
+                        <i data-lucide="calendar-days"></i>
+                        <div>
+                            <small>Study Period</small>
+                            <p>2019 – 2023</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-detail-item">
+                        <i data-lucide="graduation-cap"></i>
+                        <div>
+                            <small>Qualification</small>
+                            <p>Sijil Pelajaran Malaysia (SPM)</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="edu-chapter-experience">
+
+                <h3>My Experience</h3>
+
+                <p>
+                    My secondary school experience helped me
+                    become more independent and responsible.
+                    Throughout this period, I gained valuable
+                    academic knowledge, developed essential life
+                    skills and became more independent in making
+                    decisions. I encountered various challenges
+                    that taught me to be patient, responsible and
+                    determined in achieving my goals. Besides
+                    focusing on my studies, I also created meaningful
+                    memories with my teachers and friends. This stage
+                    of education played an important role in shaping
+                    my personality, discovering my potential and
+                    preparing me for the next chapter of my
+                    educational journey.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- CHAPTER 04 - DIPLOMA -->
+
+        <article class="edu-chapter" id="university" hidden>
+
+            <div class="edu-chapter-header">
+                <span>CHAPTER 04 / 04</span>
+                <span>2024 – Present</span>
+            </div>
+
+            <div class="edu-chapter-profile">
+
+                <img src="images/uitm.jpg"
+                     alt="Universiti Teknologi MARA"
+                     class="edu-chapter-image">
+
+                <div class="edu-chapter-details">
+
+                    <h2>Universiti Teknologi MARA (UiTM)</h2>
+
+                    <div class="edu-detail-item">
+                        <i data-lucide="map-pin"></i>
+                        <div>
+                            <small>Location</small>
+                            <p>Kampus Segamat, Johor</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-detail-item">
+                        <i data-lucide="calendar-days"></i>
+                        <div>
+                            <small>Study Period</small>
+                            <p>2024 – Present</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-detail-item">
+                        <i data-lucide="graduation-cap"></i>
+                        <div>
+                            <small>Programme</small>
+                            <p>Diploma in Information Management</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="edu-chapter-experience">
+
+                <h3>My Experience</h3>
+
+                <p>
+                    My journey as a Diploma in Information Management
+                    student at Universiti Teknologi MARA (UiTM),
+                    Kampus Segamat, cawangan Johor, has been filled
+                    with valuable experiences, meaningful friendships
+                    and continuous personal growth. Throughout my
+                    studies, I have experience the up and down in
+                    life as a student.
+                </p>
+
+                <p>
+                    In addition, I have participated in collaborative
+                    projects and industrial training recently,
+                    which allowed me to apply my knowledge in real-life
+                    situations. University life has taught me the
+                    importance of independence, adaptability,
+                    responsibility and perseverance. Despite the
+                    challenges I encountered along the way, every
+                    experience has contributed to my growth and
+                    prepared me for the next chapter of my life.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- PREVIOUS & NEXT BUTTONS -->
+
+        <div class="edu-chapter-navigation">
+
+            <button type="button" data-chapter-step="-1" disabled>
+                <i data-lucide="arrow-left"></i>
+                Previous
+            </button>
+
+            <span id="edu-chapter-counter" aria-live="polite">
+                01 / 04
+            </span>
+
+            <button type="button" data-chapter-step="1">
+                Next
+                <i data-lucide="arrow-right"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section soft-bg">
+  <div class="skills-glass">
     <h2 class="section-title">My <span>Skills</span></h2>
 
     <div class="card-grid">
@@ -83,14 +428,162 @@
         <div class="emoji">🤝</div>
         <h3>Soft Skills</h3>
         <p>Teamwork, communication and time management.</p>
-      </div>
+     </div>
+  </div>
+  </div>
+</section> 
+
+ 
+<!-- MY SKILLS AND COMPETENCIES -->
+
+<section class="section edu-competencies-section">
+
+    <div class="edu-competencies-glass">
+
+        <h2 class="section-title">
+            My Skills &amp; <span>Competencies ♡</span>
+        </h2>
+
+        <p class="edu-skills-subtitle">
+            Putting my knowledge into practice.
+        </p>
+
+        <div class="edu-table-wrapper">
+
+            <table class="edu-competencies-table">
+
+                <thead>
+
+                    <tr>
+                        <th colspan="3" class="edu-table-title">
+                            Competency Overview
+                        </th>
+                    </tr>
+
+                    <tr>
+                        <th scope="col">Category</th>
+                        <th scope="col">Competencies</th>
+                        <th scope="col">Application</th>
+                    </tr>
+
+                </thead>
+
+
+                <!-- TECHNICAL SKILLS -->
+
+                <tbody>
+
+                    <tr>
+                        <th rowspan="2" scope="rowgroup"
+                            class="edu-table-category">
+
+                            <div class="edu-category-content">
+
+                                <div class="edu-category-icon">
+                                    <i data-lucide="laptop"></i>
+                                </div>
+
+                                <span>Technical</span>
+
+                            </div>
+
+                        </th>
+
+                        <td>Web Development</td>
+                        <td>Personal portfolio website</td>
+
+                    </tr>
+
+                    <tr>
+                        <td>Information Management</td>
+                        <td>Records and documentation</td>
+                    </tr>
+
+                </tbody>
+
+
+                <!-- CREATIVE SKILLS -->
+
+                <tbody>
+
+                    <tr>
+                        <th rowspan="2" scope="rowgroup"
+                            class="edu-table-category">
+
+                            <div class="edu-category-content">
+
+                                <div class="edu-category-icon">
+                                    <i data-lucide="palette"></i>
+                                </div>
+
+                                <span>Creative</span>
+
+                            </div>
+
+                        </th>
+
+                        <td>Graphic Design</td>
+                        <td>Infographic projects</td>
+
+                    </tr>
+
+                    <tr>
+                        <td>Multimedia Production</td>
+                        <td>Video and digital content</td>
+                    </tr>
+
+                </tbody>
+
+
+                <!-- SOFT SKILLS -->
+
+                <tbody>
+
+                    <tr>
+                        <th rowspan="2" scope="rowgroup"
+                            class="edu-table-category">
+
+                            <div class="edu-category-content">
+
+                                <div class="edu-category-icon">
+                                    <i data-lucide="handshake"></i>
+                                </div>
+
+                                <span>Soft Skills</span>
+
+                            </div>
+
+                        </th>
+
+                        <td>Communication &amp; Teamwork</td>
+                        <td>Group projects</td>
+
+                    </tr>
+
+                    <tr>
+                        <td>Time Management</td>
+                        <td>Academic and internship tasks</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
     </div>
-  </section>
+
+</section>
+   
 </main>
 
+
 <footer>
-  <p>© 2026 My Personal Portfolio | Made with ♡</p>
+  <p>© 2026 My Personal Portfolio | By Iffa Fasiha Mokhtar ♡</p>
 </footer>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="script.js"></script>
 
 </body>
 </html>

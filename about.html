@@ -1,6 +1,5 @@
 
 <html>
-<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,14 +11,20 @@
 <header>
   <nav class="navbar">
     <a href="index.html" class="logo">MyPortfolio ♡</a>
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html" class="active">About Me</a>
-      <a href="education.html">Education</a>
-      <a href="experience.html">Experience</a>
-      <a href="family.html">Family</a>
-      <a href="gallery.html">Gallery</a>
-    </div>
+
+    <details class="menu">
+      <summary aria-label="Navigation menu">☰</summary>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About Me</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="family.html">Family</a>
+        <a href="gallery.html">Gallery</a>
+      </div>
+    </details>
+
   </nav>
 </header>
 
@@ -36,54 +41,220 @@
       </div>
 
       <div class="about-details">
-        <h2>Nice to Meet You! 💜</h2>
+        <h2>Hello Everyone! 💜</h2>
         <p>
-          Hello! I'm a diploma student at
-          Universiti Teknologi MARA (UiTM).
-          I enjoy exploring new things, learning
-          creative skills, and making memories.
+          I'm a part 5 diploma student of Information Management at
+          Universiti Teknologi MARA (UiTM). I'm originally from Selangor,    but now I'm currently pursuing my study in Segamat, Johor. My hobbies are including listening to musics, watching animes and I also loves foods hunting.
         </p>
 
         <div class="biodata">
-          <p><strong>Full Name:</strong> Your Full Name</p>
-          <p><strong>Nickname:</strong> Your Nickname</p>
-          <p><strong>Birthday:</strong> Your Birthday</p>
-          <p><strong>Hometown:</strong> Your Hometown</p>
+          <p><strong>Full Name:</strong> Iffa Fasiha binti Mokhtar</p>
+          <p><strong>Nickname:</strong> Iffa </p>
+          <p><strong>Birthday:</strong> 03/02/2006</p>
+          <p><strong>Hometown:</strong> Kajang, Selangor</p>
           <p><strong>Nationality:</strong> Malaysian</p>
           <p><strong>Occupation:</strong> Student</p>
+	  <div style="text-align: center; margin-top: 20px;">
+          <a href="#my-location" class="direction-btn">
+        📍 My Location
+    </a>
+</div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section soft-bg">
-    <h2 class="section-title">My <span>Interests</span></h2>
+<section class="section soft-bg">
 
-    <div class="card-grid">
-      <div class="card">
-        <div class="emoji">🎵</div>
-        <h3>Music</h3>
-        <p>I enjoy listening to my favourite songs.</p>
+  <div class="gallery-memories-glass">
+
+  <h2 class="section-title">My <span>Interests</span></h2>
+  <p class="subtitle">Discover the little things that make me happy.</p>
+  <div class="interest-grid">
+
+    <!-- MUSIC BUTTON -->
+    <button type="button" class="interest-card" onclick="showInterest('music')">
+      <div class="emoji">🎵</div>
+      <h3>Music</h3>
+      <p>Explore my favourite songs.</p>
+      <span class="interest-arrow"></span>
+    </button>
+
+    <!-- ANIME BUTTON -->
+    <button type="button" class="interest-card" onclick="showInterest('anime')">
+      <div class="emoji">🎬</div>
+      <h3>Anime</h3>
+      <p>Discover my favourite anime.</p>
+      <span class="interest-arrow"></span>
+    </button>
+
+    <!-- FOODS BUTTON -->
+    <button type="button" class="interest-card" onclick="showInterest('foods')">
+      <div class="emoji">🥘</div>
+      <h3>Foods</h3>
+      <p>Explore my favourite foods and dishes.</p>
+      <span class="interest-arrow"></span>
+    </button>
+
+  </div>
+
+  <!-- MUSIC PANEL -->
+  <div id="music" class="interest-panel">
+
+    <h2>🎵 My Favourite Songs</h2>
+
+    <div class="collection-grid">
+
+      <div class="collection-item song-item">
+        <img src="images/song1.jpg" alt="Song Cover">
+        <h4>Hate That I Made You Love Me</h4>
+        <p>Ariana Grande</p>
+
+        <audio controls preload="none">
+          <source src="audio/song1.mp3" type="audio/mpeg">
+        </audio>
       </div>
 
-      <div class="card">
-        <div class="emoji">🎨</div>
-        <h3>Design</h3>
-        <p>I love exploring creative design ideas.</p>
+      <div class="collection-item song-item">
+        <img src="images/song2.jpg" alt="Song Cover">
+        <h4>Intentions</h4>
+        <p>Justin Beiber</p>
+
+        <audio controls preload="none">
+          <source src="audio/song2.mp3" type="audio/mpeg">
+        </audio>
       </div>
 
-      <div class="card">
-        <div class="emoji">📷</div>
-        <h3>Photography</h3>
-        <p>I enjoy capturing beautiful memories.</p>
+      <div class="collection-item song-item">
+        <img src="images/song3.jpg" alt="Song Cover">
+        <h4>Thinking Out Loud</h4>
+        <p>Ed Sheeran</p>
+
+        <audio controls preload="none">
+          <source src="audio/song3.mp3" type="audio/mpeg">
+        </audio>
       </div>
+
     </div>
-  </section>
-</main>
+  </div>
 
+  <!-- ANIME PANEL -->
+  <div id="anime" class="interest-panel">
+
+    <h2>🎬 My Favourite Anime</h2>
+
+    <div class="collection-grid">
+
+      <div class="collection-item">
+        <img src="images/anime1.jpg" alt="Anime Poster">
+        <h4>Haikyu!!</h4>
+        <p>Sports | 2014-2024</p>
+      </div>
+
+      <div class="collection-item">
+        <img src="images/anime2.jpg" alt="Anime Poster">
+        <h4>Attack on Titan</h4>
+        <p>Action Anime | 2013-2023</p>
+      </div>
+
+      <div class="collection-item">
+        <img src="images/anime3.jpg" alt="Anime Poster">
+        <h4>Demon Slayer: Kimetsu no Yaiba</h4>
+        <p>Action Anime | 2019-2025</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOODS PANEL -->
+  <div id="foods" class="interest-panel">
+
+    <h2>🥘 My Favourite Foods</h2>
+
+    <div class="collection-grid">
+
+      <div class="collection-item">
+        <img src="images/food1.jpg" alt="Favourite Food">
+        <h4>BBQ Town</h4>
+        <p>One of the must food I need to have everytime I went back home.</p>
+      </div>
+
+      <div class="collection-item">
+        <img src="images/food2.jpg" alt="Favourite Food">
+        <h4>NakNak dishes</h4>
+        <p>A simple dishes that can make me full for the whole day.</p>
+      </div>
+
+      <div class="collection-item">
+        <img src="images/food3.jpg" alt="Favourite Food">
+        <h4>Sambal Udang</h4>
+        <p>Something I can never get tired of especially when it is from my mom.</p>
+      </div>
+
+       </div>
+  </div>
+
+  </div>
+</section>
+
+<!-- MY LOCATION -->
+<section class="section" id="my-location">
+
+    <div class="location-glass">
+
+        <h2>My Location</h2>
+
+        <p class="location-subtitle">
+            A place that is near to my house. ♡
+        </p>
+
+        <div class="location-map">
+
+            <img src="images/location.jpg"
+                 alt="Map showing PLPP Bangi"
+                 usemap="#plpp-map"
+                 width="400"
+                 height="289">
+
+            <map name="plpp-map">
+
+                <area shape="rect"
+                      coords="187,68,210,100"
+                      href="https://maps.app.goo.gl/PDBVtuk6PUBKfQyVA"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      alt="View PLPP on Google Maps"
+                      title="View PLPP Location">
+
+            </map>
+
+        </div>
+
+        <h3>📍 Pusat Latihan Pemulihan dan Perindustrian (PLPP) Bangi, Selangor</h3>
+
+        <p class="location-caption">
+            Click on the red pin to view the location on Google Maps.
+        </p>
+
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=2.9412278,101.7484654"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="direction-btn">
+            Get Directions ↗
+        </a>
+
+    </div>
+
+</section>
+
+</main>
 <footer>
-  <p>© 2026 My Personal Portfolio | Made with ♡</p>
+  <p>© 2026 My Personal Portfolio | By Iffa Fasiha Mokhtar ♡</p>
 </footer>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="script.js"></script>
 
 </body>
 </html>
+ 

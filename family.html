@@ -1,6 +1,5 @@
 
-<!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,14 +11,20 @@
 <header>
   <nav class="navbar">
     <a href="index.html" class="logo">MyPortfolio ♡</a>
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Me</a>
-      <a href="education.html">Education</a>
-      <a href="experience.html">Experience</a>
-      <a href="family.html" class="active">Family</a>
-      <a href="gallery.html">Gallery</a>
-    </div>
+
+    <details class="menu">
+      <summary aria-label="Navigation menu">☰</summary>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="family.html" class="active">Family</a>
+        <a href="gallery.html">Gallery</a>
+      </div>
+    </details>
+
   </nav>
 </header>
 
@@ -41,39 +46,162 @@
       <p>
         My family has always been an important part
         of my life. They are my source of encouragement,
-        happiness and motivation.
+        happiness and motivation. They are also the one who never stop from supporting me no matter what I have done and what my decision is. My beloved family always have a special place my heart💞.
       </p>
     </div>
   </section>
 
-  <section class="section soft-bg">
-    <h2 class="section-title">Family <span>Members</span></h2>
+ <section class="section soft-bg">
+  <div class="family-members-glass">
+
+    <h2 class="section-title">
+      Family <span>Members</span>
+    </h2>
 
     <div class="card-grid">
-      <div class="card">
+
+      <button class="card family-member-card"
+        onclick="openFamily('father', this)">
         <div class="emoji">💙</div>
-        <h3>My Father</h3>
-        <p>Write a short introduction about your father.</p>
-      </div>
+        <h3>My Handsome Father</h3>
+        <p>Click to know more</p>
+        <span class="family-arrow"></span>
+      </button>
 
-      <div class="card">
+      <button class="card family-member-card"
+        onclick="openFamily('mother', this)">
         <div class="emoji">💜</div>
-        <h3>My Mother</h3>
-        <p>Write a short introduction about your mother.</p>
-      </div>
+        <h3>My Beautiful Mother</h3>
+        <p>Click to know more</p>
+        <span class="family-arrow"></span>
+      </button>
 
-      <div class="card">
-        <div class="emoji">💕</div>
-        <h3>My Siblings</h3>
-        <p>Introduce your siblings and your memories together.</p>
+     <button class="card family-member-card"
+  	onclick="openFamily('siblings', this)">
+  	<div class="emoji">💕</div>
+  	<h3>My Siblings</h3>
+ 	 <p>Click to know more</p>
+ 	 <span class="family-arrow"></span>
+        </button>
+
+<!-- MY CATS BUTTON -->
+
+<button class="card family-member-card"
+  onclick="openFamily('cats', this)">
+  <div class="emoji">🐾</div>
+  <h3>My Fur Babies</h3>
+  <p>Meet my adorable little companions.</p>
+  <span class="family-arrow"></span>
+</button>
+
+</div>
+
+<!-- FATHER DETAILS -->
+    <!-- FATHER DETAILS -->
+
+    <div class="family-member-panel" id="father" hidden>
+
+      <h2>My Father 💙</h2>
+
+      <div class="family-member-content">
+
+        <img src="images/father.jpg" alt="My Father">
+
+        <div class="family-member-info">
+          <p><strong>Name:</strong> Mokhtar bin Sidol</p>
+          <p><strong>Age:</strong> 55 years old</p>
+          <p><strong>Occupation:</strong> Contractor</p>
+
+          <h3>About My Father</h3>
+          <p>My father is one of the greatest sources of strength, my silent protector and inspiration in my life. His hard work, sacrifices and dedication to our family have taught me the importance of responsibility and perseverance. Although he may not always express his love through words, his actions speak louder than anything else. I am truly grateful for everything he has done for our family. I love you ayah!! ❣️</p>
+        </div>
+
       </div>
     </div>
+
+    <!-- MOTHER DETAILS -->
+
+    <div class="family-member-panel" id="mother" hidden>
+
+      <h2>My Mother 💜</h2>
+
+      <div class="family-member-content">
+
+        <img src="images/mother.jpg" alt="My Mother">
+
+        <div class="family-member-info">
+          <p><strong>Name:</strong> Nor'aini binti Atan</p>
+          <p><strong>Age:</strong> 56 years old</p>
+          <p><strong>Occupation:</strong> A housewife</p>
+
+          <h3>About My Mother</h3>
+          <p>My mother is the heart of our family and one of the most precious people in my life.The strongest woman I've ever seen and known. Her unconditional love, patience and endless support have given me the strength to overcome many challenges. She has taught me the importance of kindness, compassion and appreciating the little things in life. I will always be grateful for her presence and sacrifices.I love you ibuu!! ❣️ </p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SIBLINGS DETAILS -->
+
+    <div class="family-member-panel" id="siblings" hidden>
+
+      <h2>My Siblings 💕</h2>
+
+      <div class="family-member-content">
+
+        <img src="images/siblings.jpg" alt="My Siblings">
+
+        <div class="family-member-info">
+          <h3>About My Siblings</h3>
+          <p>As the oldest sibling in the family, I have my sister name Iffa Diana binti Mokhtar, followed by her twin, Iffa Nadia binti Mokhtar. They are both now 30 years old this  year!! I would say that they are identical twin because I barely get to differenciate them when I was younger. Then, the one and only male sibling in the family, which is my brother, Muhd. Izz Hilmi bin Mokhtar. He is now 25 years old. I love them all equally because they always spoil me with things I want. Well, the youngest sibling plays the crucial part in the family right??😚🫰🏻</p>
+
+          <h3>Our Memories</h3>
+          <p>There is something special about growing up with siblings. We have seen each other at our best and worst, shared countless laughs and created memories that no one else could truly understand. Eventhough there was a time where we kept fighting each other, but we will end up getting each others back and help each other because that's what a siblings for. Although life may take us in different directions, a part of me will always miss the days when we were younger and had more time together. No matter how old we get, a part of me will always remember us as children.</p>
+             </div>
+    </div>
+   </div>
+
+    <!-- MY CATS DETAILS -->
+
+    <div class="family-member-panel" id="cats" hidden>
+
+      <h2>My Fur Babies 🐾</h2>
+
+      <div class="cats-grid">
+
+        <div class="cat-item">
+          <img src="images/cat1.jpg" alt="My First Cat">
+          <h4>Onyet</h4>
+        </div>
+
+        <div class="cat-item">
+          <img src="images/cat2.jpg" alt="My Second Cat">
+          <h4>Chipang</h4>
+        </div>
+
+        <div class="cat-item">
+          <img src="images/cat3.jpg" alt="My Third Cat">
+          <h4>Mochi</h4>
+        </div>
+
+      </div>
+
+      <p class="cats-caption">
+        My little bundles of joy who make every day brighter. ♡
+      </p>
+
+    </div>
+
+  </div>
   </section>
 </main>
 
 <footer>
-  <p>© 2026 My Personal Portfolio | Made with ♡</p>
+  <p>© 2026 My Personal Portfolio | By Iffa Fasiha Mokhtar ♡</p>
 </footer>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="script.js"></script>
 
 </body>
 </html>

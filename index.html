@@ -1,34 +1,51 @@
 
-<!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Home | My Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home-page">
 
 <header>
-  <nav class="navbar">
-    <a href="index.html" class="logo">MyPortfolio ♡</a>
-    <div class="nav-links">
-      <a href="index.html" class="active">Home</a>
-      <a href="about.html">About Me</a>
-      <a href="education.html">Education</a>
-      <a href="experience.html">Experience</a>
-      <a href="family.html">Family</a>
-      <a href="gallery.html">Gallery</a>
-    </div>
-  </nav>
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            MyPortfolio ♡
+        </a>
+
+        <details class="menu">
+            <summary aria-label="Navigation menu">☰</summary>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Me</a>
+                <a href="education.html">Education</a>
+                <a href="experience.html">Experience</a>
+                <a href="family.html">Family</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+        </details>
+
+    </nav>
 </header>
+
+<!-- LIVE FLIP CLOCK -->
+<div class="live-clock">
+    <p>MALAYSIA TIME · MYT</p>
+
+    <div id="liveClock" class="flip-clock"></div>
+
+    <p id="liveDate"></p>
+</div>
 
 <main>
   <section class="hero">
     <div class="hero-text">
       <span class="tag">WELCOME TO MY WORLD ✦</span>
-      <h1>Hello, I'm <span>Your Name!</span></h1>
-      <h2>A Student & Creative Learner</h2>
+      <h1>Hello, I'm <span>Iffa!!</span></h1>
+      <h2>A Diploma student from Science Information faculty😋  </h2>
       <p>
         Welcome to my personal website!
         A little space where I share my journey,
@@ -37,16 +54,22 @@
       <a href="about.html" class="btn">Get to Know Me ♡</a>
     </div>
 
-    <div class="hero-image">
+        <div class="hero-image">
+
       <img src="images/profile.jpg" alt="My Profile Picture">
+
+      
     </div>
   </section>
 
   <section class="section">
+    <section class="section">
+    <div class="gallery-memories-glass">
+
     <h2 class="section-title">Explore My <span>World</span></h2>
     <p class="subtitle">Discover more about me!</p>
 
-    <div class="card-grid">
+    <div class="card-grid home-grid">
       <a href="about.html" class="card">
         <div class="emoji">💜</div>
         <h3>About Me</h3>
@@ -71,18 +94,116 @@
         <p>Meet the people who mean a lot to me.</p>
       </a>
 
-      <a href="gallery.html" class="card">
+         <a href="gallery.html" class="card">
         <div class="emoji">📸</div>
         <h3>Gallery</h3>
         <p>My memories and achievements.</p>
       </a>
     </div>
+
+    </div>
+
   </section>
+<!-- SOCIAL MEDIA SECTION -->
+<section class="section home-section" id="social-media">
+
+  <div class="social-glass">
+
+    <h2>Let's Connect ♡</h2>
+
+    <p class="social-subtitle">
+      Find me beyond this little corner of the internet.
+    </p>
+
+    <div class="social-grid">
+
+      <!-- INSTAGRAM -->
+      <a href="https://www.instagram.com/iffa.fa_/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="social-card">
+
+        <img src="images/instagram.jpg"
+             alt="Instagram"
+             title="Visit my Instagram account!">
+
+        <h3>Instagram</h3>
+        <p>Visit Profile ↗</p>
+
+      </a>
+
+      <!-- THREADS -->
+      <a href="https://www.threads.com/@iffa.fa_"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="social-card">
+
+        <img src="images/threads.jpg"
+             alt="Threads"
+             title="You may reach me on Threads!">
+
+        <h3>Threads</h3>
+        <p>Visit Profile ↗</p>
+
+      </a>
+
+      <!-- TIKTOK -->
+      <a href="https://www.tiktok.com/@klmclover_"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="social-card">
+
+        <img src="images/tiktok.jpg"
+             alt="TikTok"
+             title="Come and visit my TikTok">
+
+        <h3>TikTok</h3>
+        <p>Visit Profile ↗</p>
+
+      </a>
+
+    </div>
+
+    <p class="social-caption">
+      Let's stay connected, wherever we are. ♡
+    </p>
+
+  </div>
+
+</section>
 </main>
 
+   <!-- SPOTIFY PLAYLIST -->
+     <details class="music-player">
+
+    <summary>
+        <span>♫</span>
+
+        <div class="music-info">
+            <strong>My Favourite Playlist</strong>
+            <small>Spotify</small>
+        </div>
+
+        <span class="music-arrow">⌄</span>
+    </summary>
+
+    <iframe
+    src="https://open.spotify.com/embed/playlist/37i9dQZF1E37pYeaMZGJG1?utm_source=generator&si=bd8d932b37b14d45"
+    width="100%"
+    height="152"
+    frameborder="0"
+    allowfullscreen=""
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+</iframe>
+
+    </details>
+
 <footer>
-  <p>© 2026 My Personal Portfolio | Made with ♡</p>
+  <p>© 2026 My Personal Portfolio | By Iffa Fasiha Mokhtar ♡</p>
 </footer>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="script.js"></script>
 
 </body>
 </html>

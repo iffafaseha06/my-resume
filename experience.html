@@ -1,6 +1,5 @@
 
-<!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,85 +11,319 @@
 <header>
   <nav class="navbar">
     <a href="index.html" class="logo">MyPortfolio ♡</a>
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Me</a>
-      <a href="education.html">Education</a>
-      <a href="experience.html" class="active">Experience</a>
-      <a href="family.html">Family</a>
-      <a href="gallery.html">Gallery</a>
-    </div>
+
+    <details class="menu">
+      <summary aria-label="Navigation menu">☰</summary>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html" class="active">Experience</a>
+        <a href="family.html">Family</a>
+        <a href="gallery.html">Gallery</a>
+      </div>
+    </details>
+
   </nav>
 </header>
 
 <main>
   <section class="page-banner">
     <h1>My <span>Experience 💼</span></h1>
-    <p>Experiences that helped me grow.</p>
+    <p>Experience that helped me grow.</p>
   </section>
 
-  <section class="section">
+<section class="section">
+
+  <div class="internship-glass">
+
     <h2 class="section-title">Internship <span>Journey</span></h2>
 
-    <div class="experience-box">
-      <span class="tag">Industrial Training 2026</span>
+    <div class="internship-overview">
+
+  <img src="images/spr.jpg"
+       alt="Suruhanjaya Pilihan Raya Malaysia"
+       id="spr-journey-photo">
+
+  <div class="internship-tag">
+  <span class="tag">Industrial Training 2026</span>
+</div>
+
       <h2>Suruhanjaya Pilihan Raya Malaysia (SPR)</h2>
       <h3>Akademi Pilihan Raya (APR)</h3>
+
+      <div class="internship-details">
+        <p><strong>Position:</strong> Industrial Trainee</p>
+        <p><strong>Department:</strong> Akademi Pilihan Raya</p>
+        <p><strong>Duration:</strong> 27th July – 18th September 2026</p>
+        <p><strong>Location:</strong> Presint 2, Wilayah Persekutuan Putrajaya, Malaysia</p>
+      </div>
+
       <p>
-        During my internship, I had the opportunity
-        to participate in various activities involving
-        voter education, social media content creation,
-        training management and resource centre operations.
+        During my industrial training  at Suruhanjaya Pilihan Raya (SPR), I had the opportunity
+        to gain practical experience in four different areas
+        of Akademi Pilihan Raya. This experience allowed me
+        to develop new skills and gain exposure to a
+        professional working environment.
       </p>
+
     </div>
-  </section>
 
-  <section class="section soft-bg">
-    <h2 class="section-title">Activities & <span>Responsibilities</span></h2>
+  </div>
 
-    <div class="card-grid">
-      <div class="card">
-        <div class="emoji">🗳️</div>
-        <h3>Voter Education</h3>
-        <p>
-          Assisted staff in preparing materials and
-          conducting election simulations for students.
-        </p>
-      </div>
+</section>
 
-      <div class="card">
+
+<!-- AREAS OF INVOLVEMENT -->
+
+<section class="section soft-bg">
+
+  <div class="internship-glass">
+
+    <h2 class="section-title">Areas of <span>Involvement</span></h2>
+
+    <p class="subtitle">
+      Click on each area to explore my experiences.
+    </p>
+
+    <div class="area-grid">
+
+      <button class="card area-card"
+        onclick="openArea('communication', this)">
         <div class="emoji">🎥</div>
-        <h3>Social Media Content</h3>
-        <p>
-          Assisted with video recording, content creation,
-          and social media livestream sessions.
-        </p>
-      </div>
+        <h3>Strategic Communications</h3>
+        <p>Social media and content creation.</p>
+        <span class="area-arrow"></span>
+      </button>
 
-      <div class="card">
+      <button class="card area-card"
+        onclick="openArea('resource', this)">
         <div class="emoji">📚</div>
-        <h3>Resource Centre</h3>
-        <p>
-          Assisted with library materials, asset checking,
-          digital newspaper clippings and documentation.
-        </p>
-      </div>
+        <h3>Registrar & Resource Centre</h3>
+        <p>Library and information management.</p>
+        <span class="area-arrow"></span>
+      </button>
 
-      <div class="card">
+      <button class="card area-card"
+        onclick="openArea('training', this)">
         <div class="emoji">📋</div>
         <h3>Training Management</h3>
-        <p>
-          Participated in activities involving election
-          training materials and module preparation.
-        </p>
+        <p>Training modules and materials.</p>
+        <span class="area-arrow"></span>
+      </button>
+
+      <button class="card area-card"
+        onclick="openArea('voter', this)">
+        <div class="emoji">🗳️</div>
+        <h3>Voter Education</h3>
+        <p>Educational programmes and simulations.</p>
+        <span class="area-arrow"></span>
+      </button>
+
+    </div>
+
+
+    <!-- STRATEGIC COMMUNICATIONS -->
+
+    <div class="area-panel" id="communication" hidden>
+
+      <h2>🎥 Strategic Communications</h2>
+
+      <div class="area-task-grid">
+
+        <div class="area-task">
+          <img src="images/communication1.jpg" alt="Content Creation">
+          <h3>Content Creation</h3>
+          <p>Assisted staff in creating National Day content.</p>
+        </div>
+
+        <div class="area-task">
+          <img src="images/communication2.jpg" alt="TikTok Live">
+          <h3>Social Media Livestream</h3>
+          <p>Participated as an admin during weekly live sessions.</p>
+        </div>
+
+        <div class="area-task">
+          <img src="images/communication3.jpg" alt="Studio Recording">
+          <h3>Studio Recording</h3>
+          <p>Participated in video recording and studio preparation.</p>
+        </div>
+
       </div>
     </div>
-  </section>
+
+
+    <!-- REGISTRAR & RESOURCE CENTRE -->
+
+    <div class="area-panel" id="resource" hidden>
+
+      <h2>📚 Registrar & Resource Centre</h2>
+
+      <div class="area-task-grid">
+
+        <div class="area-task">
+          <img src="images/resource1.jpg" alt="Asset Management">
+          <h3>Asset Management</h3>
+          <p>Assisted in checking and recording library assets.</p>
+        </div>
+
+        <div class="area-task">
+          <img src="images/resource2.jpg" alt="Newspaper Digitisation">
+          <h3>Newspaper Digitisation</h3>
+          <p>Scanned and organised historical newspaper clippings.</p>
+        </div>
+        
+        <div class="area-task">
+          <img src="images/resource3.jpg" alt="Infographic Design">
+          <h3>Infographic Design</h3>
+          <p>Designed an infographic for the resource centre.</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- TRAINING MANAGEMENT -->
+
+    <div class="area-panel" id="training" hidden>
+
+      <h2>📋 Training Management</h2>
+
+      <div class="area-task-grid">
+
+        <div class="area-task">
+          <img src="images/training1.jpg" alt="Training Module">
+          <h3>Training Module</h3>
+          <p>Assisted in recreating visual materials for training modules.</p>
+        </div>
+
+        <div class="area-task">
+          <img src="images/training2.jpg" alt="Studio Preparation">
+          <h3>Studio Preparation</h3>
+          <p>Assisted staff in preparing recording equipment in the studio.</p>
+        </div>
+       <div class="area-task">
+          <img src="images/training3.jpg" alt="TOT Recording">
+          <h3>TOT Video Recording</h3>
+          <p>Participated in recording Training of Trainers videos.</p>
+        </div>
+
+       </div>
+    </div>
+
+
+    <!-- VOTER EDUCATION -->
+
+    <div class="area-panel" id="voter" hidden>
+
+      <h2>🗳️ Voter Education</h2>
+
+      <div class="area-task-grid">
+
+        <div class="area-task">
+          <img src="images/voter1.jpg" alt="Voter Education Programme">
+          <h3>Voter Education Programme</h3>
+          <p>Participated in educational programmes at schools.</p>
+        </div>
+
+        <div class="area-task">
+          <img src="images/voter2.jpg" alt="Election Simulation">
+          <h3>Election Simulation</h3>
+          <p>Guided students during election simulation activities.</p>
+        </div>
+        <div class="area-task">
+          <img src="images/voter3.jpg" alt="Ballot Box Preparation">
+          <h3>Ballot Box Preparation</h3>
+          <p>Assisted in preparing and sealing ballot boxes.</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</section>
+ <!-- SKILLS GAINED & PERSONAL REFLECTION -->
+
+<section class="section experience-extra">
+
+  <!-- SKILLS GAINED -->
+
+  <div class="gained-glass">
+
+    <h2>Skills Gained</h2>
+
+    <div class="gained-grid">
+
+      <div class="gained-card">
+        <i data-lucide="messages-square"></i>
+        <p>Communication</p>
+      </div>
+
+      <div class="gained-card">
+        <i data-lucide="users"></i>
+        <p>Teamwork</p>
+      </div>
+
+      <div class="gained-card">
+        <i data-lucide="folder-open"></i>
+        <p>Information Management</p>
+      </div>
+
+      <div class="gained-card">
+        <i data-lucide="clapperboard"></i>
+        <p>Content Creation</p>
+      </div>
+
+      <div class="gained-card">
+        <i data-lucide="scan-line"></i>
+        <p>Digitisation</p>
+      </div>
+
+      <div class="gained-card">
+        <i data-lucide="clock"></i>
+        <p>Time Management</p>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- PERSONAL REFLECTION -->
+
+  <div class="reflection-glass">
+
+    <h2>My Personal Reflection</h2>
+
+   <p>
+     <strong><em>
+     “Every opportunity is a chance to learn,
+     every challenge is a chance to grow,
+     and every experience is a part of my story.”
+     </em></strong>
+   </p>
+
+    <p>
+      My internship was more than just an academic
+      requirement. It was an opportunity to step
+      outside my comfort zone, discover my potential
+      and grow both personally and professionally.
+    </p>
+
+  </div>
+
+</section> 
 </main>
 
+
 <footer>
-  <p>© 2026 My Personal Portfolio | Made with ♡</p>
+  <p>© 2026 My Personal Portfolio | By Iffa Fasiha Mokhtar ♡</p>
 </footer>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="script.js"></script>
 
 </body>
 </html>
